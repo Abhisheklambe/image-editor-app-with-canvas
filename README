@@ -1,0 +1,116 @@
+# 🖼️ Image Editor App
+
+A simple and powerful **Image Editing Web App** built using **HTML5 Canvas, JavaScript, and DOM Manipulation**.
+
+Users can upload an image, apply real-time filters, reset changes, and download the edited image.
+
+---
+
+## 🚀 Features
+
+* 📤 Upload Image
+* 🎨 Real-time Filters on Canvas
+* 🧩 Dynamic Slider Controls
+* ♻ Reset to Default
+* ⬇ Download Edited Image
+* 📐 Auto Image Fit
+* ⚡ Fast Performance
+* ✅ No external libraries
+
+---
+
+## 🧠 Filters Supported
+
+| Filter     | Range    |
+| ---------- | -------- |
+| Brightness | 0 – 200  |
+| Contrast   | 0 – 200  |
+| Saturation | 0 – 200  |
+| Hue Rotate | 0 – 360  |
+| Blur       | 0 – 20px |
+| Grayscale  | 0 – 100  |
+| Sepia      | 0 – 100  |
+| Opacity    | 0 – 100  |
+| Invert     | 0 – 100  |
+
+Filters are auto-generated using this object:
+
+```javascript
+const filters = {
+  brightness: { value: 100, default: 100, min: 0, max: 200, unit: "%" },
+  contrast: { value: 100, default: 100, min: 0, max: 200, unit: "%" },
+  saturate: { value: 100, default: 100, min: 0, max: 200, unit: "%" },
+  hueRotate: { value: 0, default: 0, min: 0, max: 360, unit: "deg" },
+  blur: { value: 0, default: 0, min: 0, max: 20, unit: "px" },
+  grayscale: { value: 0, default: 0, min: 0, max: 100, unit: "%" },
+  sepia: { value: 0, default: 0, min: 0, max: 100, unit: "%" },
+  opacity: { value: 100, default: 100, min: 0, max: 100, unit: "%" },
+  invert: { value: 0, default: 0, min: 0, max: 100, unit: "%" }
+};
+```
+
+---
+
+## 📂 Project Structure
+
+```
+📁 Image Editor
+ ├── index.html
+ ├── style.css
+ ├── script.js
+ └── README.md
+```
+
+---
+
+## 🎯 How It Works
+
+1️⃣ Upload image
+2️⃣ App fits image to canvas
+3️⃣ Sliders update filters in real-time
+4️⃣ Reset button restores defaults
+5️⃣ Download button saves edited PNG
+
+---
+
+## 🧪 Browser Support
+
+✔ Chrome
+✔ Edge
+✔ Firefox
+✔ Opera
+✔ Safari
+
+---
+
+## 🛠️ Built With
+
+* HTML5
+* CSS
+* JavaScript
+* Canvas API
+* DOM Manipulation
+
+---
+
+## ⭐ Future Improvements
+
+* ⭕ Crop Tool
+* 🔁 Rotate / Flip
+* 🔍 Zoom & Pan
+* 🎨 Preset Filters
+* ↩ Undo / Redo
+
+---
+
+## 🙌 Author
+
+This project is created to practice:
+
+* Real-world JavaScript
+* Canvas Image Processing
+* DOM Logic & UI Interaction
+
+---
+
+Enjoy editing! ✨
